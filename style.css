@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+.perfil {
+    background-color: #9e9c23; 
+    width: 400px;              
+    padding: 20px;             
+    margin: 50px auto;         
+    border-radius: 15px;       
+    border: 2px solid #000;   
+    text-align: center;        
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2); 
+}
+
+#fotoPerfil {
+    width: 150px;
+    height: 150px;
+    background-color: rgb(94, 89, 17);
+    border-radius: 50%;
+    margin: 0 auto 15px;
+}
+
+button {
+    padding: 10px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+#menuEdicao {
+    display: none;
+    margin-top: 15px;
+}

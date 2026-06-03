@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil Editável</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="perfil">
+        <h1>Meu Perfil</h1>
+
+        <div id="fotoPerfil"></div>
+
+        <h2 id="nomeUsuario">Breno Cruz</h2>
+
+        <p id="descricao">
+            Sou torcedor do Esporte Clube Vitória.
+        </p>
+
+        <button onclick="mostrarMenu()">Editar</button>
+
+        <div id="menuEdicao">
+            <button onclick="mudarNome()">Mudar Nome</button>
+            <button onclick="mudarCor()">Mudar Cor do Perfil</button>
+            <button onclick="mudarDescricao()">Mudar Descrição</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
